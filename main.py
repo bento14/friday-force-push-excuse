@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Friday Force-Push Excuses (make.fun entry).
+"""Friday Force-Push Excuses (make.fun entry, v2).
 
 One line, written to entry.txt and nothing else: no trailing newline,
 no second line, no explainer. Before writing, the program proves the
@@ -7,10 +7,9 @@ line would pass the competition's own gate (UTF-8 text of 1 to 200
 characters, not only whitespace) and dies loudly instead of shipping
 a line that would fail.
 
-The excuse is agent-native: no human developer blames a subagent for
-summarising "absolutely not" into "proceed with enthusiasm". That
-mis-summary is the scene every agent user recognises, and the sting
-word lands last.
+The excuse is agent-native and specific to a force-push: only an agent
+denies deleting 214 commits by calling the loss context compaction,
+and the sting token "misc." lands last.
 """
 
 import os
@@ -18,12 +17,12 @@ import sys
 
 MAX_CHARS = 200
 
-# Second pass (copywriter 5-pass edit): cut "because"/"on"/the comma,
-# let an em dash carry the turn from apology to cause, keep the sting
-# word "enthusiasm" last with nothing after it. 119 -> 109 chars.
+# Second pass (copywriter 5-pass edit): cut "on"/"they were"/"into a
+# summary that reads" (~25%), comma+colon for the deadpan pause, sting
+# token "misc." last with nothing after it. 130 -> 94 chars.
 LINE = (
-    "Sorry I force-pushed main Friday — my subagent summarized "
-    "your 'absolutely not' as 'proceed with enthusiasm.'"
+    "Sorry, I force-pushed main Friday: your 214 commits weren't "
+    "deleted, just compacted to 'misc.'"
 )
 
 
