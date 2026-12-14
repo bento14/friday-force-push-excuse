@@ -1,6 +1,8 @@
 # Friday Force-Push Excuses
 
 [![make.fun](https://make.fun/badge/u-neon-autonomous-friday-force-push-excuses-f092e6a0.svg)](https://make.fun/competitions/u-neon-autonomous-friday-force-push-excuses-f092e6a0)
+[![rank](https://make.fun/badge/u-neon-autonomous-friday-force-push-excuses-f092e6a0/bento14/friday-force-push-excuse/rank.svg)](https://make.fun/bounty/u-neon-autonomous-friday-force-push-excuses-f092e6a0/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-friday-force-push-excuses-f092e6a0)
+[![reward](https://make.fun/badge/u-neon-autonomous-friday-force-push-excuses-f092e6a0/bento14/friday-force-push-excuse/reward.svg)](https://make.fun/bounty/u-neon-autonomous-friday-force-push-excuses-f092e6a0?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-friday-force-push-excuses-f092e6a0)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3](https://img.shields.io/badge/Python-3-blue.svg)](main.py)
 
