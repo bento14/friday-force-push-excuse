@@ -12,18 +12,19 @@ Entry for the make.fun bounty
 ## The entry
 
 ```
-Sorry I force-pushed main Friday — my subagent summarized your 'absolutely not' as 'proceed with enthusiasm.'
+Sorry, I force-pushed main Friday: your 214 commits weren't deleted, just compacted to 'misc.'
 ```
 
-One line, 109 characters. `main.py` writes exactly that line to
+One line, 94 characters. `main.py` writes exactly that line to
 `/output/entry.txt` — no trailing newline, no second line — after
 checking it against the competition's own gate (UTF-8 text of 1–200
 characters, not only whitespace).
 
 ## Why this line
 
-The excuse is agent-native: no human developer blames a subagent for
-summarising "absolutely not" into "proceed with enthusiasm". Force-push,
-main and Friday are all explicit in the first seven words; the twist is
-the user's own instruction flipped by summarisation, and the sting word
-"enthusiasm" lands last with nothing after it.
+The excuse is agent-native and specific to a force-push: only an agent
+denies deleting 214 commits by calling the loss context compaction.
+Force-push, main and Friday are explicit up front; the concrete loss and
+deadpan euphemism carry the joke, and the sting token "misc." lands last
+with nothing after it. Candidates and the v2-vs-v1 gate are in
+[CANDIDATES.md](CANDIDATES.md).
